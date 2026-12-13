@@ -1,1475 +1,1064 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>R. Abida Portfolio</title>
+<title>R. Abida | AI & Software Development Portfolio</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
-
 <style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-    font-family:'Poppins',sans-serif;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
 }
 
-html{
-    scroll-behavior:smooth;
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
 }
 
-
-body{
-
-    background:#020c1b;
-    color:#eaeaea;
-    overflow-x:hidden;
-
+body {
+    background: #020c1b;
+    color: #eaeaea;
+    overflow-x: hidden;
 }
 
-
-/* PARTICLES BACKGROUND */
-
-#particles-js{
-
-    position:fixed;
-    width:100%;
-    height:100%;
-    z-index:-1;
-
+a {
+    color: inherit;
 }
 
+/* PARTICLES */
 
+#particles-js {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
 
 /* NAVBAR */
 
-
-.navbar{
-
-    position:fixed;
-    top:0;
-    width:100%;
-    padding:18px 10%;
-
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-
-    background:rgba(2,12,27,.9);
-
-    backdrop-filter:blur(15px);
-
-    z-index:999;
-
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    padding: 18px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(2,12,27,.95);
+    backdrop-filter: blur(15px);
+    z-index: 999;
 }
 
-
-.logo{
-
-    font-size:25px;
-    font-weight:700;
-    color:#00eaff;
-
+.logo {
+    font-size: 25px;
+    font-weight: 700;
+    color: #00eaff;
 }
 
-
-.navbar a{
-
-    color:white;
-    text-decoration:none;
-    margin-left:25px;
-    font-weight:500;
-
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
 }
 
-
-.navbar a:hover{
-
-    color:#00eaff;
-
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: .3s;
 }
 
+.navbar nav a:hover {
+    color: #00eaff;
+}
 
-
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: #00eaff;
+    font-size: 25px;
+    cursor: pointer;
+}
 
 /* HERO */
 
-
-.hero{
-
-    min-height:100vh;
-
-    padding:150px 10% 80px;
-
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:center;
-
+.hero {
+    min-height: 100vh;
+    padding: 150px 10% 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
 }
 
-
-.hero h1{
-
-    font-size:55px;
-
+.hero-left {
+    flex: 1;
 }
 
-
-.hero h1 span{
-
-    color:#00eaff;
-
+.hero h1 {
+    font-size: clamp(38px, 5vw, 55px);
 }
 
-
-.hero h2{
-
-    margin-top:15px;
-    color:#00eaff;
-
+.hero h1 span {
+    color: #00eaff;
 }
 
-
-.hero p{
-
-    margin:20px 0;
-
-    max-width:600px;
-
-    line-height:1.7;
-
+.hero h2 {
+    margin-top: 15px;
+    color: #00eaff;
+    min-height: 40px;
 }
 
-
-
-.profile-img img{
-
-    width:300px;
-
-    height:300px;
-
-    border-radius:50%;
-
-    object-fit:cover;
-
-    border:5px solid #00eaff;
-
-    box-shadow:0 0 40px #00eaff;
-
+.hero p {
+    margin: 20px 0;
+    max-width: 650px;
+    line-height: 1.9;
+    color: #d5dce8;
 }
 
-
-
-
-
-.btn{
-
-
-    display:inline-block;
-
-    padding:12px 30px;
-
-    background:#00eaff;
-
-    color:#020c1b;
-
-    border-radius:30px;
-
-    margin-right:15px;
-
-    text-decoration:none;
-
-    font-weight:600;
-
-
+.profile-img img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00eaff;
+    box-shadow: 0 0 40px rgba(0,234,255,.5);
 }
 
-
-.btn:hover{
-
-    background:white;
-
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #00eaff;
+    color: #020c1b;
+    border-radius: 30px;
+    margin: 8px 10px 8px 0;
+    text-decoration: none;
+    font-weight: 600;
+    transition: .3s;
 }
 
-
-
-/* SECTION */
-
-
-.section{
-
-    padding:90px 10%;
-
-    text-align:center;
-
+.btn:hover {
+    background: white;
+    transform: translateY(-3px);
 }
 
+/* SECTIONS */
 
-.section h2{
-
-    color:#00eaff;
-
-    font-size:40px;
-
-    margin-bottom:40px;
-
+.section {
+    padding: 90px 10%;
+    text-align: center;
 }
 
+.section h2 {
+    color: #00eaff;
+    font-size: 38px;
+    margin-bottom: 40px;
+}
 
-
-
-/* GLASS CARD */
-
+/* CARDS */
 
 .card,
 .skill-card,
 .project-card,
-.about-box{
-
-
-    background:rgba(255,255,255,.08);
-
-    backdrop-filter:blur(15px);
-
-    border-radius:20px;
-
-    padding:30px;
-
-    border:1px solid rgba(0,234,255,.2);
-
-    box-shadow:0 0 25px rgba(0,234,255,.2);
-
-
+.about-box {
+    background: rgba(255,255,255,.07);
+    backdrop-filter: blur(15px);
+    border-radius: 18px;
+    padding: 28px;
+    border: 1px solid rgba(0,234,255,.2);
+    box-shadow: 0 0 20px rgba(0,234,255,.12);
+    transition: .35s;
 }
 
-
-
+.card:hover,
+.skill-card:hover,
+.project-card:hover,
+.about-box:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 0 25px rgba(0,234,255,.2);
+}
 
 /* ABOUT */
 
-
-.about-container{
-
-
-    display:grid;
-
-    grid-template-columns:repeat(3,1fr);
-
-    gap:25px;
-
-
+.about-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
 }
 
-
-.about-box{
-
-    text-align:left;
-
+.about-box {
+    text-align: left;
 }
 
-
-.about-box h3{
-
-    color:#00eaff;
-
-    margin-bottom:15px;
-
+.about-box h3 {
+    color: #00eaff;
+    margin-bottom: 15px;
 }
 
-
-.about-box p{
-
-    line-height:1.7;
-
-    color:#ddd;
-
+.about-box p {
+    line-height: 1.8;
+    color: #ddd;
 }
-
-
-
 
 /* SKILLS */
 
-
-.skills{
-
-
-    display:grid;
-
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-
-    gap:25px;
-
-
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
 }
 
-
-
-.skill-card{
-
-
-    text-align:left;
-
+.skill-card {
+    text-align: left;
 }
 
-
-.skill-title{
-
-
-    display:flex;
-
-    justify-content:space-between;
-
-    margin-bottom:10px;
-
+.skill-card h3 {
+    color: #00eaff;
+    margin-bottom: 12px;
 }
 
-
-.skill-bar{
-
-
-    height:10px;
-
-    background:#0b1f3a;
-
-    border-radius:20px;
-
+.skill-card p {
+    color: #ddd;
+    line-height: 1.9;
 }
-
-
-
-.skill-progress{
-
-
-    height:100%;
-
-    background:#00eaff;
-
-    border-radius:20px;
-
-}
-
-
-
-
 
 /* PROJECTS */
 
-
-.projects-container{
-
-
-    display:grid;
-
-    grid-template-columns:repeat(2,1fr);
-
-    gap:30px;
-
-
+.projects-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
 }
 
-
-
-.project-card{
-
-
-    overflow:hidden;
-
-    transition:.4s;
-
-
+.project-card {
+    overflow: hidden;
+    text-align: left;
 }
 
-
-
-.project-card:hover{
-
-
-    transform:translateY(-10px);
-
-
+.project-card h3 {
+    color: #00eaff;
+    margin-bottom: 15px;
+    font-size: 21px;
 }
 
-
-
-.project-card img{
-
-
-    width:100%;
-
-    height:200px;
-
-    object-fit:cover;
-
-
+.project-card p {
+    line-height: 1.8;
+    color: #ddd;
 }
 
-
-.project-content{
-
-
-    padding:20px;
-
-    text-align:left;
-
-
+.project-icon {
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0,234,255,.08);
+    border-radius: 12px;
+    margin-bottom: 20px;
+    color: #00eaff;
+    font-size: 40px;
 }
 
-
-
-.project-content h3{
-
-
-    color:#00eaff;
-
-    margin-bottom:15px;
-
-
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
 }
 
+.project-links a {
+    display: inline-block;
+    color: #00eaff;
+    border: 1px solid #00eaff;
+    border-radius: 25px;
+    padding: 8px 17px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
 
-
+.project-links a:hover {
+    background: #00eaff;
+    color: #020c1b;
+}
 
 /* EXPERIENCE */
 
-
-ul{
-
-    margin-top:15px;
-
-    padding-left:20px;
-
+.experience-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    text-align: left;
 }
 
-
-li{
-
-    margin:10px 0;
-
+.experience-card h3 {
+    color: #00eaff;
+    margin-bottom: 10px;
 }
 
+.experience-card h4 {
+    margin-bottom: 10px;
+}
 
+.experience-card p,
+.experience-card li {
+    line-height: 1.8;
+    color: #ddd;
+}
 
+ul {
+    margin-top: 15px;
+    padding-left: 20px;
+}
+
+li {
+    margin: 8px 0;
+}
 
 /* CONTACT */
 
-
-.contact-icons a{
-
-
-    color:#00eaff;
-
-    font-size:30px;
-
-    margin:15px;
-
-
+.contact-card {
+    max-width: 700px;
+    margin: auto;
+    line-height: 2.5;
 }
 
+.contact-card a {
+    color: #00eaff;
+    text-decoration: none;
+}
 
+.contact-card a:hover {
+    text-decoration: underline;
+}
 
+.contact-icons {
+    margin-top: 20px;
+}
+
+.contact-icons a {
+    color: #00eaff;
+    font-size: 30px;
+    margin: 15px;
+}
 
 /* FOOTER */
 
-
-footer{
-
-
-    padding:20px;
-
-    text-align:center;
-
-    background:#010814;
-
-    color:#aaa;
-
-
+footer {
+    padding: 25px;
+    text-align: center;
+    background: #010814;
+    color: #aaa;
 }
 
+/* SCROLL ANIMATION */
 
+.reveal {
+    opacity: 0;
+    transform: translateY(35px);
+    transition: opacity .8s ease, transform .8s ease;
+}
 
-
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
 
 /* RESPONSIVE */
 
+@media(max-width: 900px) {
 
-@media(max-width:900px){
+    .navbar {
+        padding: 18px 6%;
+    }
 
+    .menu-toggle {
+        display: block;
+    }
 
-.hero{
+    .navbar nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 20px 6%;
+        background: #020c1b;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
 
-    flex-direction:column;
+    .navbar nav.open {
+        display: flex;
+    }
 
-    text-align:center;
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 130px 6% 70px;
+    }
 
+    .hero p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile-img img {
+        width: 240px;
+        height: 240px;
+    }
+
+    .about-container,
+    .projects-container,
+    .experience-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
 }
 
+@media(max-width: 500px) {
 
+    .hero h1 {
+        font-size: 36px;
+    }
 
-.profile-img{
+    .section h2 {
+        font-size: 30px;
+    }
 
-    margin-top:40px;
-
+    .hero .btn {
+        margin: 7px;
+    }
 }
-
-
-
-.about-container,
-.projects-container{
-
-
-    grid-template-columns:1fr;
-
-
-}
-
-
-
-.navbar nav{
-
-    display:none;
-
-}
-
-
-.hero h1{
-
-    font-size:40px;
-
-}
-
-
-}
-
-
 </style>
-
 </head>
-<body>
 
+<body>
 
 <div id="particles-js"></div>
 
-
-<!-- NAVBAR -->
+<!-- NAVIGATION -->
 
 <header class="navbar">
 
-    <div class="logo">
-        R. Abida
-    </div>
+    <div class="logo">R. Abida</div>
 
+    <button class="menu-toggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false">
+        <i class="fas fa-bars"></i>
+    </button>
 
-    <nav>
-
+    <nav id="site-navigation">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#contact">Contact</a>
-
     </nav>
 
 </header>
 
-
-
-
-<!-- HOME SECTION -->
-
+<!-- HOME -->
 
 <section id="home" class="hero">
 
+    <div class="hero-left">
 
-<div class="hero-left">
+        <h1>Hello, I'm <span>R. Abida</span></h1>
 
+        <h2 id="typing"></h2>
 
-<h1>
-Hello, I'm <span>R. Abida</span>
-</h1>
+        <p>
+            Final-year B.Tech student in Artificial Intelligence and
+            Data Science, passionate about building intelligent
+            applications and solving real-world problems through
+            Artificial Intelligence, Machine Learning, Natural
+            Language Processing, and Software Development.
+            Skilled in Python, SQL, and data analytics, with
+            hands-on experience developing AI-powered solutions
+            and interactive applications.
+        </p>
 
+        <a href="#projects" class="btn">Explore Projects</a>
 
-<h2 id="typing"></h2>
+        <a href="R_Abida_Resume (1).pdf"
+           class="btn"
+           download>
+            Download Resume
+        </a>
 
+    </div>
 
-<p>
-Final-year B.Tech student in Artificial Intelligence and Data Science, 
-passionate about building intelligent applications and solving real-world problems 
-through Artificial Intelligence, Machine Learning, Natural Language Processing, and Software Development. 
-Skilled in Python, SQL, and data analytics, with hands-on experience developing AI-powered solutions and 
-interactive applications.
-
-</p>
-
-
-
-<a href="#projects" class="btn">
-Explore Projects
-</a>
-
-
-<a href="R_Abida_Resume (1).pdf" class="btn" download>
-Download Resume
-</a>
-
-
-</div>
-
-
-
-<div class="profile-img">
-
-<img src="R Abida.png" alt="R Abida">
-
-</div>
-
+    <div class="profile-img">
+        <img src="R Abida.png" alt="R. Abida">
+    </div>
 
 </section>
 
+<!-- ABOUT -->
 
+<section id="about" class="section reveal">
 
+    <h2>About Me</h2>
 
+    <div class="about-container">
 
-<!-- ABOUT SECTION -->
+        <div class="about-box">
 
+            <h3>Who I Am</h3>
 
-<section id="about" class="section">
+            <p>
+                I am R. Abida, a final-year B.Tech student
+                specializing in Artificial Intelligence and
+                Data Science. I have a strong interest in
+                programming, machine learning, NLP, and
+                application development.
+            </p>
 
+        </div>
 
-<h2>About Me</h2>
+        <div class="about-box">
 
+            <h3>What I Do</h3>
 
+            <p>
+                I work on machine learning applications,
+                data analysis, database integration, and
+                interactive applications using Python,
+                SQL, PostgreSQL, and Streamlit.
+            </p>
 
-<div class="about-container">
+        </div>
 
+        <div class="about-box">
 
-<div class="about-box">
+            <h3>Career Objective</h3>
 
+            <p>
+                My goal is to contribute to innovative
+                software and AI projects, strengthen my
+                development skills, and build practical
+                technology solutions for real-world problems.
+            </p>
 
-<h3>
-Who I Am
-</h3>
+        </div>
 
-
-<p>
-
-I am R. Abida, a B.Tech Artificial Intelligence & Data Science student
-with strong foundations in Machine Learning, NLP, Python and Data Analysis.
-I enjoy creating AI-powered applications that solve practical challenges.
-
-</p>
-
-
-</div>
-
-
-
-
-
-<div class="about-box">
-
-
-<h3>
-What I Do
-</h3>
-
-
-<p>
-
-I develop machine learning models, perform data analysis,
-build NLP applications and create interactive applications using
-Python, Streamlit and cloud technologies.
-
-</p>
-
-
-</div>
-
-
-
-
-
-<div class="about-box">
-
-
-<h3>
-Career Objective
-</h3>
-
-
-<p>
-
-My goal is to contribute to innovative AI and Data Science projects
-while continuously improving my technical skills and solving
-data-driven problems.
-
-</p>
-
-
-</div>
-
-
-
-</div>
-
+    </div>
 
 </section>
 
+<!-- SKILLS -->
 
+<section id="skills" class="section reveal">
 
+    <h2>Technical Skills</h2>
 
+    <div class="skills">
 
+        <div class="skill-card">
+            <h3>Programming</h3>
+            <p>Python · SQL · JavaScript</p>
+        </div>
 
-<!-- SKILLS SECTION -->
+        <div class="skill-card">
+            <h3>AI & Machine Learning</h3>
+            <p>
+                Machine Learning · Natural Language Processing ·
+                Scikit-learn · NLTK
+            </p>
+        </div>
 
+        <div class="skill-card">
+            <h3>Data Analytics</h3>
+            <p>
+                Pandas · Excel · Data Cleaning ·
+                Exploratory Data Analysis · Data Visualization
+            </p>
+        </div>
 
-<section id="skills" class="section">
+        <div class="skill-card">
+            <h3>Web & Application Development</h3>
+            <p>HTML · CSS · JavaScript · Streamlit</p>
+        </div>
 
+        <div class="skill-card">
+            <h3>Database & Cloud</h3>
+            <p>PostgreSQL · Neon · Firebase · Cloud Technologies</p>
+        </div>
 
-<h2>
-Technical Skills
-</h2>
-
-
-
-<div class="skills">
-
-
-
-<div class="skill-card">
-
-<div class="skill-title">
-<span>Python</span>
-<span>90%</span>
-</div>
-
-<div class="skill-bar">
-<div class="skill-progress" style="width:90%"></div>
-</div>
-
-</div>
-
-
-
-
-
-<div class="skill-card">
-
-<div class="skill-title">
-<span>Machine Learning</span>
-<span>85%</span>
-</div>
-
-<div class="skill-bar">
-<div class="skill-progress" style="width:85%"></div>
-</div>
-
-</div>
-
-
-
-
-
-<div class="skill-card">
-
-<div class="skill-title">
-<span>Natural Language Processing</span>
-<span>80%</span>
-</div>
-
-<div class="skill-bar">
-<div class="skill-progress" style="width:80%"></div>
-</div>
-
-</div>
-
-
-
-
-
-<div class="skill-card">
-
-<div class="skill-title">
-<span>SQL & Data Analysis</span>
-<span>80%</span>
-</div>
-
-<div class="skill-bar">
-<div class="skill-progress" style="width:80%"></div>
-</div>
-
-</div>
-
-
-
-
-
-<div class="skill-card">
-
-<div class="skill-title">
-<span>Streamlit</span>
-<span>75%</span>
-</div>
-
-<div class="skill-bar">
-<div class="skill-progress" style="width:75%"></div>
-</div>
-
-</div>
-
-
-
-
-
-<div class="skill-card">
-
-<div class="skill-title">
-<span>HTML CSS JavaScript</span>
-<span>85%</span>
-</div>
-
-<div class="skill-bar">
-<div class="skill-progress" style="width:85%"></div>
-</div>
-
-</div>
-
-
-
-</div>
-
+    </div>
 
 </section>
 
+<!-- PROJECTS -->
 
+<section id="projects" class="section reveal">
 
+    <h2>Featured Projects</h2>
 
+    <div class="projects-container">
 
+        <!-- VELOOP -->
 
+        <div class="project-card">
 
+            <div class="project-icon">
+                <i class="fas fa-chart-line"></i>
+            </div>
 
-<!-- PROJECT SECTION -->
+            <h3>VELOOP Rewards – Product Analytics Platform</h3>
 
+            <p>
+                Developed an end-to-end product analytics
+                dashboard with PostgreSQL database integration,
+                data processing, interactive visualizations,
+                user behaviour analysis, wallet and withdrawal
+                tracking, referral analytics, and data-quality
+                validation.
+                <br><br>
+                <b>Technologies:</b>
+                Python, SQL, PostgreSQL (Neon), Streamlit.
+            </p>
 
-<section id="projects" class="section">
+            <div class="project-links">
 
+                <a href="https://github.com/R-ABIDA/VeLoop-Rewards-Product-Analytics"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
 
-<h2>
-Projects
-</h2>
+                <a href="https://veloop-rewards-appuct-analytics-crpntwuvkwxjzq9besdn7x.streamlit.app/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fas fa-external-link-alt"></i> Live Dashboard
+                </a>
 
+            </div>
 
+        </div>
 
-<div class="projects-container">
+        <!-- INTERVIA -->
 
+        <div class="project-card">
 
+            <div class="project-icon">
+                <i class="fas fa-robot"></i>
+            </div>
 
+            <h3>InterVia – AI Interview Coach</h3>
 
+            <p>
+                An AI-powered interview preparation application
+                designed to help users practise interviews and
+                receive AI-driven feedback. Demonstrates my
+                interest in AI integration and interactive,
+                user-focused application development.
+                <br><br>
+                <b>Focus:</b> AI-powered application development.
+            </p>
 
-<div class="project-card">
+            <div class="project-links">
 
+                <a href="https://intervia-ai-coach-ggly.onrender.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fas fa-external-link-alt"></i> Live Application
+                </a>
 
-<img src="fake-job-detection.png">
+            </div>
 
+        </div>
 
-<div class="project-content">
+        <!-- FAKE JOB -->
 
+        <div class="project-card">
 
-<h3>
-Real-Time Fake Job Detection System
-</h3>
+            <div class="project-icon">
+                <i class="fas fa-shield-alt"></i>
+            </div>
 
+            <h3>Real-Time Fake Job Detection System</h3>
 
-<p>
+            <p>
+                Machine-learning application that analyses
+                job-related text to identify potentially
+                fraudulent job postings.
+                <br><br>
+                <b>Technologies:</b>
+                Python, NLP, NLTK, Scikit-learn,
+                Random Forest, SMOTE, Streamlit.
+                <br><br>
+                <b>Reported model accuracy:</b> 98%.
+            </p>
 
-AI-based fake job detection system using NLP and Machine Learning.
+        </div>
 
-<br><br>
+        <!-- CLOUD STORAGE -->
 
-<b>Technologies:</b>
+        <div class="project-card">
 
-Python, NLP, NLTK, Scikit-learn,
-Random Forest, SMOTE, Streamlit
+            <div class="project-icon">
+                <i class="fas fa-cloud"></i>
+            </div>
 
-<br><br>
+            <h3>Cloud-Based File Storage & Sharing System</h3>
 
-<b>Accuracy:</b> 98%
+            <p>
+                Cloud storage application with authentication,
+                file upload, and sharing features.
+                <br><br>
+                <b>Technologies:</b>
+                HTML, CSS, JavaScript, Firebase.
+            </p>
 
-</p>
+        </div>
 
+        <!-- VOICE SHOPPING -->
 
-</div>
+        <div class="project-card">
 
+            <div class="project-icon">
+                <i class="fas fa-microphone"></i>
+            </div>
 
-</div>
+            <h3>Voice-Based Shopping Assistant</h3>
 
+            <p>
+                Voice-enabled assistant designed to help
+                users search for products through spoken
+                commands.
+                <br><br>
+                <b>Technologies:</b>
+                Python, Speech Recognition,
+                HTML, CSS, JavaScript.
+            </p>
 
+        </div>
 
+        <!-- SMARTPHONE TRACKER -->
 
+        <div class="project-card">
 
+            <div class="project-icon">
+                <i class="fas fa-mobile-alt"></i>
+            </div>
 
-<div class="project-card">
+            <h3>Smartphone Usage Tracker</h3>
 
+            <p>
+                Streamlit application for tracking screen-time
+                information and encouraging more mindful
+                digital habits.
+                <br><br>
+                <b>Technologies:</b>
+                Python, Streamlit, Pandas.
+            </p>
 
-<img src="cloud-storage.png">
+        </div>
 
+        <!-- PORTFOLIO -->
 
-<div class="project-content">
+        <div class="project-card">
 
+            <div class="project-icon">
+                <i class="fas fa-laptop-code"></i>
+            </div>
 
-<h3>
-Cloud-Based File Storage & Sharing System
-</h3>
+            <h3>Personal Portfolio Website</h3>
 
+            <p>
+                Personal portfolio website presenting my
+                technical skills, experience, projects,
+                and development work.
+                <br><br>
+                <b>Technologies:</b> HTML, CSS, JavaScript.
+            </p>
 
-<p>
+            <div class="project-links">
 
-Secure cloud storage application with authentication,
-upload and sharing features.
+                <a href="https://github.com/R-ABIDA/Abida-Portfolio-Website-"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
 
-<br><br>
+            </div>
 
-<b>Technologies:</b>
+        </div>
 
-HTML, CSS, JavaScript, Firebase
-
-</p>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-<div class="project-card">
-
-
-<img src="voice-shopping.png">
-
-
-<div class="project-content">
-
-
-<h3>
-Voice-Based Shopping Assistant
-</h3>
-
-
-<p>
-
-AI assistant that helps users search products
-using voice commands.
-
-<br><br>
-
-<b>Technologies:</b>
-
-Python, Speech Recognition,
-HTML, CSS, JavaScript
-
-</p>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-<div class="project-card">
-
-
-<img src="smartphone tracker.png">
-
-
-<div class="project-content">
-
-
-<h3>
-Smartphone Addiction Tracker
-</h3>
-
-
-<p>
-
-Application to monitor screen time and
-encourage healthy digital habits.
-
-<br><br>
-
-<b>Technologies:</b>
-
-Python, Streamlit, Pandas
-
-</p>
-
-
-</div>
-
-
-</div>
-
-
-
-
-</div>
-
+    </div>
 
 </section>
-
-
-
-
-
 
 <!-- EXPERIENCE -->
 
+<section id="experience" class="section reveal">
 
-<section id="experience" class="section">
+    <h2>Experience</h2>
 
+    <div class="experience-container">
 
-<h2>
-Experience
-</h2>
+        <div class="card experience-card">
 
+            <h3>Data Science Intern</h3>
 
+            <h4>Cognifyz Technologies</h4>
 
-<div class="projects-container">
+            <p>March 2025 – April 2025</p>
 
+            <ul>
+                <li>Performed data cleaning and preprocessing using Python.</li>
+                <li>Applied exploratory data analysis techniques.</li>
+                <li>Built and evaluated machine learning models.</li>
+            </ul>
 
+        </div>
 
-<div class="project-card">
+        <div class="card experience-card">
 
+            <h3>AI-Powered Data Analysis Intern</h3>
 
-<div class="project-content">
+            <h4>Excelerate – Remote</h4>
 
+            <p>June 2026 – July 2026</p>
 
-<h3>
-Data Science Intern
-</h3>
+            <ul>
+                <li>Worked with real-world datasets.</li>
+                <li>Performed data analysis and visualization.</li>
+                <li>Collaborated in a remote technical team.</li>
+            </ul>
 
+        </div>
 
-<h4>
-Cognifyz Technologies
-</h4>
-
-
-<p>
-March 2025 - April 2025
-</p>
-
-
-<ul>
-
-<li>
-Performed data cleaning and preprocessing using Python.
-</li>
-
-<li>
-Applied EDA techniques to discover insights.
-</li>
-
-<li>
-Built and evaluated machine learning models.
-</li>
-
-</ul>
-
-
-</div>
-
-
-</div>
-
-
-
-
-
-
-
-<div class="project-card">
-
-
-<div class="project-content">
-
-
-<h3>
-AI Powered Data Analysis Intern
-</h3>
-
-
-<h4>
-Excelerate (Remote)
-</h4>
-
-
-<p>
-June 2026 - July 2026
-</p>
-
-
-<ul>
-
-<li>
-Worked with real-world datasets.
-</li>
-
-<li>
-Performed data analysis and visualization.
-</li>
-
-<li>
-Collaborated in a remote technical team.
-</li>
-
-</ul>
-
-
-</div>
-
-
-</div>
-
-
-
-</div>
-
+    </div>
 
 </section>
-
-
-
-
-
 
 <!-- CONTACT -->
 
+<section id="contact" class="section reveal">
 
-<section id="contact" class="section">
+    <h2>Contact Me</h2>
 
+    <div class="card contact-card">
 
-<h2>
-Contact
-</h2>
+        <p>
+            <i class="fas fa-envelope"></i>
+            Email:
+            <a href="mailto:rabida900@gmail.com">
+                rabida900@gmail.com
+            </a>
+        </p>
 
+        <p>
+            <i class="fab fa-linkedin"></i>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/r-abida/"
+               target="_blank"
+               rel="noopener noreferrer">
+                linkedin.com/in/r-abida
+            </a>
+        </p>
 
-<div class="card">
+        <p>
+            <i class="fab fa-github"></i>
+            GitHub:
+            <a href="https://github.com/R-ABIDA"
+               target="_blank"
+               rel="noopener noreferrer">
+                github.com/R-ABIDA
+            </a>
+        </p>
 
+        <div class="contact-icons">
 
-<p>
-Email: rabida900@gmail.com
-</p>
+            <a href="https://www.linkedin.com/in/r-abida/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
 
+            <a href="https://github.com/R-ABIDA"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
 
-<p>
-LinkedIn: linkedin.com/in/r-abida
-</p>
+            <a href="mailto:rabida900@gmail.com"
+               aria-label="Email">
+                <i class="fas fa-envelope"></i>
+            </a>
 
+        </div>
 
-<p>
-GitHub: github.com/R-ABIDA
-</p>
-
-
-
-<div class="contact-icons">
-
-
-<a href="https://linkedin.com/in/r-abida">
-<i class="fab fa-linkedin"></i>
-</a>
-
-
-<a href="https://github.com/R-ABIDA">
-<i class="fab fa-github"></i>
-</a>
-
-
-</div>
-
-
-</div>
-
+    </div>
 
 </section>
+
 <!-- FOOTER -->
 
 <footer>
-
-© 2026 R. Abida | AI & Data Science Portfolio
-
+    © 2026 R. Abida | AI & Data Science Portfolio
 </footer>
-
-
-
-
 
 <!-- PARTICLES JS -->
 
 <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
 
-
 <script>
-
-particlesJS("particles-js",{
-
-particles:{
-
-number:{
-value:80
-},
-
-color:{
-value:"#00eaff"
-},
-
-
-shape:{
-type:"circle"
-},
-
-
-opacity:{
-value:0.5
-},
-
-
-size:{
-value:3
-},
-
-
-line_linked:{
-
-enable:true,
-
-distance:150,
-
-color:"#00eaff",
-
-opacity:0.2,
-
-width:1
-
-},
-
-
-move:{
-
-enable:true,
-
-speed:1
-
+if (window.particlesJS) {
+    particlesJS("particles-js", {
+        particles: {
+            number: { value: 65 },
+            color: { value: "#00eaff" },
+            shape: { type: "circle" },
+            opacity: { value: 0.45 },
+            size: { value: 3 },
+            line_linked: {
+                enable: true,
+                distance: 150,
+                color: "#00eaff",
+                opacity: 0.2,
+                width: 1
+            },
+            move: {
+                enable: true,
+                speed: 1
+            }
+        },
+        interactivity: {
+            events: {
+                onhover: {
+                    enable: true,
+                    mode: "repulse"
+                }
+            }
+        }
+    });
 }
-
-
-},
-
-
-interactivity:{
-
-events:{
-
-onhover:{
-
-enable:true,
-
-mode:"repulse"
-
-}
-
-}
-
-}
-
-});
-
 </script>
-
-
-
-
-
 
 <!-- TYPING EFFECT -->
 
-
 <script>
-
-
-const text=[
-
-"AI & Data Science Student",
-
-"Machine Learning Enthusiast",
-
-"NLP Developer",
-
-"Data Analytics Explorer"
-
+const titles = [
+    "AI & Data Science Student",
+    "Software Development Enthusiast",
+    "Machine Learning Enthusiast",
+    "NLP Developer",
+    "Data Analytics Explorer"
 ];
 
+let titleIndex = 0;
+let charIndex = 0;
+let deleting = false;
 
-let index=0;
+const typing = document.getElementById("typing");
 
-let char=0;
+function typeEffect() {
 
+    const current = titles[titleIndex];
 
-const typing=document.getElementById("typing");
+    if (!deleting) {
+        typing.textContent = current.substring(0, charIndex + 1);
+        charIndex++;
 
+        if (charIndex === current.length) {
+            deleting = true;
+            setTimeout(typeEffect, 1400);
+            return;
+        }
 
+    } else {
+        typing.textContent = current.substring(0, charIndex - 1);
+        charIndex--;
 
-function typeEffect(){
+        if (charIndex === 0) {
+            deleting = false;
+            titleIndex = (titleIndex + 1) % titles.length;
+        }
+    }
 
-
-if(char < text[index].length){
-
-
-typing.innerHTML += text[index].charAt(char);
-
-char++;
-
-setTimeout(typeEffect,100);
-
-
+    setTimeout(typeEffect, deleting ? 45 : 90);
 }
-
-else{
-
-
-setTimeout(deleteEffect,1500);
-
-
-}
-
-
-
-}
-
-
-
-
-function deleteEffect(){
-
-
-if(char>0){
-
-
-typing.innerHTML=text[index].substring(0,char-1);
-
-char--;
-
-setTimeout(deleteEffect,50);
-
-
-}
-
-else{
-
-
-index=(index+1)%text.length;
-
-
-setTimeout(typeEffect,500);
-
-
-}
-
-
-
-}
-
-
 
 typeEffect();
-
-
 </script>
 
+<!-- MOBILE NAVIGATION -->
 
+<script>
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.getElementById("site-navigation");
 
+menuToggle.addEventListener("click", () => {
 
+    const isOpen = navigation.classList.toggle("open");
 
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
 
+    menuToggle.innerHTML = isOpen
+        ? '<i class="fas fa-times"></i>'
+        : '<i class="fas fa-bars"></i>';
+
+});
+
+navigation.querySelectorAll("a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        navigation.classList.remove("open");
+
+        menuToggle.setAttribute("aria-expanded", "false");
+
+        menuToggle.innerHTML = '<i class="fas fa-bars"></i>';
+
+    });
+
+});
+</script>
 
 <!-- SCROLL ANIMATION -->
 
-
 <script>
+const observer = new IntersectionObserver((entries) => {
 
+    entries.forEach(entry => {
 
-const observer = new IntersectionObserver((entries)=>{
+        if (entry.isIntersecting) {
 
+            entry.target.classList.add("visible");
 
-entries.forEach(entry=>{
+            observer.unobserve(entry.target);
 
+        }
 
-if(entry.isIntersecting){
+    });
 
+}, { threshold: 0.1 });
 
-entry.target.style.opacity="1";
-
-entry.target.style.transform="translateY(0)";
-
-
-}
-
-
+document.querySelectorAll(".reveal").forEach(element => {
+    observer.observe(element);
 });
-
-
-});
-
-
-
-document.querySelectorAll(
-
-".section,.project-card,.skill-card,.about-box"
-
-)
-
-.forEach((el)=>{
-
-
-el.style.opacity="0";
-
-el.style.transform="translateY(50px)";
-
-el.style.transition="1s";
-
-
-observer.observe(el);
-
-
-});
-
-
-
 </script>
 
-
-
-
-
 </body>
-
 </html>
